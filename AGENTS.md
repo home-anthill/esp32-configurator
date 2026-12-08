@@ -70,7 +70,7 @@ The codebase is small and follows a straightforward pipeline: **YAML input → P
 
 ## Supported device target
 
-Generated secrets are used by the ten networked ESP32-S3 Arduino firmwares. ESP32-S3 is the only supported board family; the tool does not select boards or configure GPIOs. Changing a profile API token also requires regenerating deployed firmware credentials and reflashing; backend rotation does not update device secrets automatically.
+Generated secrets are used by the nine networked ESP32-S3 Arduino firmwares. ESP32-S3 is the only supported board family; the tool does not select boards or configure GPIOs. Changing a profile API token also requires regenerating deployed firmware credentials and reflashing; backend rotation does not update device secrets automatically.
 
 ## Shared device identity contract
 
